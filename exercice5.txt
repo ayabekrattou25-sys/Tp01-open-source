@@ -1,0 +1,5 @@
+Exercice 5 : Historique des commits
+
+Nombre de commits : 3
+
+L'historique des commits permet de suivre les modifications apportées au projet. .
