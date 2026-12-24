@@ -22,5 +22,5 @@ Licence
 
 Ce projet est distribué sous licence MIT.
 ## Méthode
-
-Le taux de croissance est calculé sur la phase exponentielle.
+.Le taux de croissance est calculé sur la phase exponentielle.
+La température d’incubation n’est pas précisée dans les données disponibles.
